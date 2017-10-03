@@ -50,5 +50,10 @@ then, create the chain by geth
 then, you can interact with console    
 `geth --identity "MyTestNetNode" --datadir /path/to/test-net-blockchain --nodiscover --networkid 1999 console`    
     
-
-
+## c.P2P connection
+get the peer information(better has public ip)    
+`admin.nodeInfo.enode`
+    
+then add this public node to your private node, when connected, both has connection to each other    
+`admin.addPeer("enode://c667fdf1f6846af74ed14070ef9ffeee33e98ff8ab0dd43f67415868974d8205e0fb7f55f6f37e9e1ebb112adfc0b88755714c7bc83a7ac47d30f8eb53118687@172.31.62.34:30303?discport=0")`    
+Note: the ip is public ip, otherwise it lose function after your ip changes    
