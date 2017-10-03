@@ -62,7 +62,7 @@ Note: the ip is public ip, otherwise it lose function after your ip changes
     
 ## d.Send Ethers Between Accounts
 Node 1    
-`web3.fromWei(eth.getBalance(eth.coinbase), "ether")`
+`web3.fromWei(eth.getBalance(eth.coinbase), "ether")`    
 `personal.unlockAccount(eth.coinbase)`    
 `eth.sendTransaction({from: eth.coinbase, to: "0xfb0104d3b425495c5575829be0ba9af825540f54", value: web3.toWei(10, "ether")})`    
 Node 2    
