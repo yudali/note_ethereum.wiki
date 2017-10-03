@@ -1,9 +1,16 @@
 # 1.AWS_Ubuntu 
   https://eu-central-1.console.aws.amazon.com/ec2/v2/home?region=eu-central-1#Instances:sort=instanceId    
   allow "ubuntu" has permission to write file in ftp folder for transfer file    
-  `chown -R ubuntu /ftp` 
+  `chown -R ubuntu /ftp`   
 
-# 2.Private Ethereum blockchain
+# 2.Install geth client    
+`sudo apt-get install software-properties-common    
+ sudo add-apt-repository -y ppa:ethereum/ethereum    
+ sudo apt-get update    
+ sudo apt-get install ethereum`    
+     
+
+# 3.Private Ethereum blockchain
 ## Reference
 http://www.jitsejan.nl/setting-up-private-ethereum-blockchain.html    
 https://blockgeeks.com/two-node-setup-of-a-private-ethereum/    
@@ -15,8 +22,7 @@ https://github.com/ethereum/go-ethereum/wiki/Command-Line-Options
 4 geth removedb  --datadir /path/to/...    : Start by removing your previously created blockchain database    
 5 web3.fromWei(eth.getBalance(eth.accounts[0]), “ether”)    
 6 geth attach /path/to/endpoint/geth.ipc    
-7 eth.pendingTransactions
-8 
+7 eth.pendingTransactions    
 
 
 
