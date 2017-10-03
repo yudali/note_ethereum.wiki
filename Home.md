@@ -2,9 +2,20 @@
   https://us-east-2.console.aws.amazon.com/ec2/v2/home?region=us-east-2#
 
 # 2.Private Ethereum blockchain
-## a.Geth using command
+## Reference
+http://www.jitsejan.nl/setting-up-private-ethereum-blockchain.html    
+https://blockgeeks.com/two-node-setup-of-a-private-ethereum/    
+https://github.com/ethereum/go-ethereum/wiki/Command-Line-Options     
+## a.Geth using command       
 1 geth version: show you the info about geth    
 2 geth --help :     
+3 geth account new --datadir /path/to/...   
+4 geth removedb  --datadir /path/to/...    : Start by removing your previously created blockchain database    
+5 web3.fromWei(eth.getBalance(eth.accounts[0]), “ether”)    
+6 geth attach /path/to/endpoint/geth.ipc    
+7 eth.pendingTransactions
+8 
+
 
 
 ## b.genesis block
@@ -22,6 +33,13 @@ there is python tool (find in the master branch) to create the first block, only
         "93f932b3b87e08cdaf0877994e44feb4c93e81aa": 
          { "balance": "0x1337000000000000000000" }     
     }
-}`      
+}` 
+     
 then, create the chain by geth    
- `geth --identity "MyTestNetNode" --nodiscover --networkid 1999 --datadir /path/to/test-net-blockchain  init /path/to/CustomGenesis.json`
+ `geth --identity "MyTestNetNode" --nodiscover --networkid 1999 --datadir /path/to/test-net-blockchain  init /path/to/CustomGenesis.json`    
+    
+then, you can interact with console    
+`geth --identity "MyTestNetNode" --datadir /path/to/test-net-blockchain --nodiscover --networkid 1999 console`    
+    
+
+
