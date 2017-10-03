@@ -22,6 +22,6 @@ there is python tool (find in the master branch) to create the first block, only
         "93f932b3b87e08cdaf0877994e44feb4c93e81aa": 
          { "balance": "0x1337000000000000000000" }     
     }
-}`    
+}`>      
 then, create the chain by geth    
-> `geth --identity "MyTestNetNode" --nodiscover --networkid 1999 --datadir /path/to/test-net-blockchain  init /path/to/CustomGenesis.json`
+> `geth --identity "MyTestNetNode" --nodiscover --networkid 1999 --datadir /path/to/test-net-blockchain  init /path/to/CustomGenesis.json`>
