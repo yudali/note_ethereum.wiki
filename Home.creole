@@ -1,5 +1,7 @@
 # 1.AWS_Ubuntu 
-  https://eu-central-1.console.aws.amazon.com/ec2/v2/home?region=eu-central-1#Instances:sort=instanceId
+  https://eu-central-1.console.aws.amazon.com/ec2/v2/home?region=eu-central-1#Instances:sort=instanceId    
+  allow "ubuntu" has permission to write file in ftp folder for transfer file    
+  `chown -R ubuntu /ftp` 
 
 # 2.Private Ethereum blockchain
 ## Reference
