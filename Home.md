@@ -21,7 +21,7 @@ https://github.com/ethereum/go-ethereum/wiki/Command-Line-Options
 2 geth --help :     
 3 geth account new --datadir /path/to/...   
 4 geth removedb  --datadir /path/to/...    : Start by removing your previously created blockchain database    
-5 web3.fromWei(eth.getBalance(eth.accounts[0]), “ether”)    
+5 web3.fromWei(eth.getBalance(eth.accounts[0]), "ether")    
 6 geth attach /path/to/endpoint/geth.ipc    
 7 eth.pendingTransactions    
 
@@ -56,5 +56,5 @@ get the peer information(better has public ip)
 `admin.nodeInfo.enode`   
     
 then add this public node to your private node, when connected, both has connection to each other    
-`admin.addPeer("enode://c667fdf1f6846af74ed14070ef9ffeee33e98ff8ab0dd43f67415868974d8205e0fb7f55f6f37e9e1ebb112adfc0b88755714c7bc83a7ac47d30f8eb53118687@172.31.62.34:30303?discport=0")`    
+`admin.addPeer("enode://f136e4cd5e7b087b458ffc035c815fc316fba54e476f22d629b07d5515a4c1519935a1f483aa2b7160949a63bc7d10f6805d60537b7fe1a79165fc7c01002caa@18.194.190.237:30303?discport=0")`    
 Note: the ip is public ip, otherwise it lose function after your ip changes    
