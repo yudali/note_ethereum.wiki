@@ -59,3 +59,11 @@ then add this public node to your private node, when connected, both has connect
 (let the main chain longer than other chain)    
 `admin.addPeer("enode://f136e4cd5e7b087b458ffc035c815fc316fba54e476f22d629b07d5515a4c1519935a1f483aa2b7160949a63bc7d10f6805d60537b7fe1a79165fc7c01002caa@18.194.190.237:30303?discport=0")`    
 Note: the ip is public ip, otherwise it lose function after your ip changes    
+    
+## d.Send Ethers Between Accounts
+Node 1    
+`web3.fromWei(eth.getBalance(eth.coinbase), "ether")`
+`personal.unlockAccount(eth.coinbase)`    
+`eth.sendTransaction({from: eth.coinbase, to: "0xfb0104d3b425495c5575829be0ba9af825540f54", value: web3.toWei(10, "ether")})`    
+Node 2    
+`web3.fromWei(eth.getBalance(eth.coinbase), "ether")`
