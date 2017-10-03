@@ -4,10 +4,10 @@
   `chown -R ubuntu /ftp`   
 
 # 2.Install geth client    
-`sudo apt-get install software-properties-common    
- sudo add-apt-repository -y ppa:ethereum/ethereum    
- sudo apt-get update    
- sudo apt-get install ethereum`    
+`sudo apt-get install software-properties-common`    
+`sudo add-apt-repository -y ppa:ethereum/ethereum`       
+`sudo apt-get update`   
+`sudo apt-get install ethereum`    
      
 
 # 3.Private Ethereum blockchain
