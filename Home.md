@@ -16,7 +16,7 @@ http://www.jitsejan.nl/setting-up-private-ethereum-blockchain.html
 https://blockgeeks.com/two-node-setup-of-a-private-ethereum/    
 https://github.com/ethereum/go-ethereum/wiki/Command-Line-Options     
 ## a.Geth using command
-**eth  miner  personal  admin **
+**eth  miner  personal  admin**    
 1 geth version: show you the info about geth    
 2 geth --help :     
 3 geth account new --datadir /path/to/...   
