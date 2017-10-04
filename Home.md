@@ -54,11 +54,15 @@ there is python tool (find in the master branch) to create the first block, only
 ``` 
     
     
-then, create the chain by geth    
- `geth --identity "MyTestNetNode" --nodiscover --networkid 1999 --datadir /path/to/test-net-blockchain  init /path/to/CustomGenesis.json`    
+then, create the chain by geth  
+```  
+ geth --identity "MyTestNetNode" --nodiscover --networkid 1999 --datadir /path/to/test-net-blockchain  init /path/to/CustomGenesis.json   
+```
     
 then, you can interact with console    
-`geth --identity "MyTestNetNode" --datadir /path/to/test-net-blockchain --nodiscover --networkid 1999 console`    
+```
+geth --identity "MyTestNetNode" --datadir /path/to/test-net-blockchain --nodiscover --networkid 1999 console    
+```  
     
 ## c.P2P connection
 get the peer information(better has public ip)  
