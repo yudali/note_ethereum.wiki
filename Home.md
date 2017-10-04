@@ -17,13 +17,13 @@ https://blockgeeks.com/two-node-setup-of-a-private-ethereum/
 https://github.com/ethereum/go-ethereum/wiki/Command-Line-Options     
 ## a.Geth using command
 **eth  miner  personal  admin**    
-1 geth version: show you the info about geth    
-2 geth --help :     
-3 geth account new --datadir /path/to/...   
-4 geth removedb  --datadir /path/to/...    : Start by removing your previously created blockchain database    
-5 web3.fromWei(eth.getBalance(eth.accounts[0]), "ether")    
-6 geth attach /path/to/endpoint/geth.ipc    
-7 eth.pendingTransactions    
+* geth version: show you the info about geth    
+* geth --help :     
+* geth account new --datadir /path/to/...   
+* geth removedb  --datadir /path/to/...    : Start by removing your previously created blockchain database    
+* web3.fromWei(eth.getBalance(eth.accounts[0]), "ether")    
+* geth attach /path/to/endpoint/geth.ipc    
+* eth.pendingTransactions    
 
 
 
