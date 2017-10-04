@@ -12,7 +12,8 @@
 # 3.Private Ethereum blockchain
 ## Reference
 http://www.jitsejan.nl/setting-up-private-ethereum-blockchain.html    
-https://blockgeeks.com/two-node-setup-of-a-private-ethereum/    
+https://blockgeeks.com/two-node-setup-of-a-private-ethereum/   
+https://blockgeeks.com/two-node-setup-of-a-private-ethereum-on-aws-with-contract-deployment-part-2/     
 https://github.com/ethereum/go-ethereum/wiki/Command-Line-Options     
 ## a. Geth using command
 **eth  miner  personal  admin  txpool**    
