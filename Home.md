@@ -4,7 +4,7 @@
   `chown -R ubuntu /ftp`   
 
 # 2.Install geth client    
-`sudo apt-get install software-properties-common`    
+`sudo apt-get install software-properties-common    
 `sudo add-apt-repository -y ppa:ethereum/ethereum`       
 `sudo apt-get update`   
 `sudo apt-get install ethereum`    
