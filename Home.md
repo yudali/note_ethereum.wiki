@@ -29,7 +29,7 @@ https://github.com/ethereum/go-ethereum/wiki/Command-Line-Options
 
 ## b.genesis block
 there is python tool (find in the master branch) to create the first block, only other node has the same genesis block with you created, the node agrees your protocol    
-
+```
 {         
     "config": {     
         "chainId": 15,      
@@ -51,7 +51,7 @@ there is python tool (find in the master branch) to create the first block, only
         "0xe86ee31b7d32b743907fa7438c422a1803717deb": { "balance": "40000000000000000000" }    
     }        
 }    
-    
+``` 
     
     
 then, create the chain by geth    
