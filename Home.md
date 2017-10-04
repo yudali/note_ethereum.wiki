@@ -89,12 +89,7 @@ Node 2
 
 # 4. Deploying Contract
 Open a NEW PowerShell prompt as Administrator (to ensure that it reloads the path)   
-Run (Window + R) > powershell    
-* install #Chocolatety provider:    
-get-packageprovider -name chocolatey    
-* install #NodeJS    
-install-package nodejs    
-         
+download https://nodejs.org/en/ install nodejs and npm for windows         
 `npm install -g npm`    
 `npm install -g --production windows-build-tools&nbsp; `      
 `npm install -g ethereumjs-testrpc truffle`              
