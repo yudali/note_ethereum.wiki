@@ -89,9 +89,9 @@ Node 2
 
 # 4. Deploying Contract
 Open a NEW PowerShell prompt as Administrator (to ensure that it reloads the path)        
-*npm install -g npm    
-*npm install -g --production windows-build-tools&nbsp;     
-*npm install -g ethereumjs-testrpc truffle         
+`npm install -g npm`    
+`npm install -g --production windows-build-tools&nbsp; `      
+`npm install -g ethereumjs-testrpc truffle`              
 
 # 5. Solidity Learning
 * https://blockgeeks.com/guides/how-to-learn-solidity/    
