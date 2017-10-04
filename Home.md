@@ -8,14 +8,13 @@
 `sudo add-apt-repository -y ppa:ethereum/ethereum`       
 `sudo apt-get update`   
 `sudo apt-get install ethereum`    
-     
-
+    
 # 3.Private Ethereum blockchain
 ## Reference
 http://www.jitsejan.nl/setting-up-private-ethereum-blockchain.html    
 https://blockgeeks.com/two-node-setup-of-a-private-ethereum/    
 https://github.com/ethereum/go-ethereum/wiki/Command-Line-Options     
-## a.Geth using command
+## a. Geth using command
 **eth  miner  personal  admin**    
 * geth version: show you the info about geth    
 * geth --help :     
@@ -25,9 +24,7 @@ https://github.com/ethereum/go-ethereum/wiki/Command-Line-Options
 * geth attach /path/to/endpoint/geth.ipc    
 * eth.pendingTransactions    
 
-
-
-## b.genesis block
+## b. genesis block
 there is python tool (find in the master branch) to create the first block, only other node has the same genesis block with you created, the node agrees your protocol    
 ```
 {
@@ -64,7 +61,7 @@ then, you can interact with console
 geth --identity "MyTestNetNode" --datadir /path/to/test-net-blockchain --nodiscover --networkid 1999 console    
 ```  
     
-## c.P2P connection
+## c. P2P connection
 get the peer information(better has public ip)  
 `admin.peers`      
 `admin.nodeInfo.enode`   
@@ -76,7 +73,7 @@ admin.addPeer("enode://f136e4cd5e7b087b458ffc035c815fc316fba54e476f22d629b07d551
 ```
 Note: the ip is public ip, otherwise it lose function after your ip changes    
     
-## d.Send Ethers Between Accounts
+## d. Send Ethers Between Accounts
 Node 1    
 `web3.fromWei(eth.getBalance(eth.coinbase), "ether")`    
 `personal.unlockAccount(eth.coinbase)`    
