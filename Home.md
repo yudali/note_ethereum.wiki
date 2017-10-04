@@ -30,7 +30,8 @@ https://github.com/ethereum/go-ethereum/wiki/Command-Line-Options
 ## b.genesis block
 there is python tool (find in the master branch) to create the first block, only other node has the same genesis block with you created, the node agrees your protocol    
 
-
+$ dad
+$ dd
 
 
 then, create the chain by geth    
