@@ -30,26 +30,26 @@ https://github.com/ethereum/go-ethereum/wiki/Command-Line-Options
 ## b.genesis block
 there is python tool (find in the master branch) to create the first block, only other node has the same genesis block with you created, the node agrees your protocol    
 ```
-{         
-    "config": {     
-        "chainId": 15,      
-        "homesteadBlock": 0,      
-        "eip155Block": 0,     
-        "eip158Block": 0      
-    },       
-    "nonce": "0x0000000000000042",       
-    "mixhash": "0x0000000000000000000000000000000000000000000000000000000000000000",       
-    "difficulty": "0x4000",        
-    "alloc": {},     
-    "coinbase": "0x0000000000000000000000000000000000000000",     
-    "timestamp": "0x00",    
-    "parentHash": "0x0000000000000000000000000000000000000000000000000000000000000000",    
-    "gasLimit": "0xffffffff",    
-    "alloc": {    
-        "0xfb82f6d873addc0032a08aaa05bb2c338ce49b45": { "balance": "20000000000000000000" },    
-        "0xc257beaea430afb3a09640ce7f020c906331f805": { "balance": "40000000000000000000" },    
-        "0xe86ee31b7d32b743907fa7438c422a1803717deb": { "balance": "40000000000000000000" }    
-    }        
+{
+    "config": {
+        "chainId": 15,
+        "homesteadBlock": 0,
+        "eip155Block": 0,
+        "eip158Block": 0
+    },
+    "nonce": "0x0000000000000042",
+    "mixhash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "difficulty": "0x4000",
+    "alloc": {},
+    "coinbase": "0x0000000000000000000000000000000000000000",
+    "timestamp": "0x00",
+    "parentHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "gasLimit": "0xffffffff",
+    "alloc": {
+        "0xfb82f6d873addc0032a08aaa05bb2c338ce49b45": { "balance": "20000000000000000000" },
+        "0xc257beaea430afb3a09640ce7f020c906331f805": { "balance": "40000000000000000000" },
+        "0xe86ee31b7d32b743907fa7438c422a1803717deb": { "balance": "40000000000000000000" }
+    }    
 }    
 ``` 
     
