@@ -88,11 +88,14 @@ Node 2
 `web3.fromWei(eth.getBalance(eth.coinbase), "ether")`    
 
 # 4. Deploying Contract
+## npm
 Open a NEW PowerShell prompt as Administrator (to ensure that it reloads the path)   
 download https://nodejs.org/en/ install nodejs and npm for windows, Restart PC             
 `npm install -g npm`    
 `npm install -g --production windows-build-tools&nbsp; `      
 `npm install -g ethereumjs-testrpc truffle`              
+## Truffle
+http://truffleframework.com/docs/getting_started/installation    
 
 # 5. Solidity Learning
 * https://blockgeeks.com/guides/how-to-learn-solidity/    
