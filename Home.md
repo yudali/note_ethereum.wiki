@@ -15,6 +15,9 @@
 * https://blockgeeks.com/two-node-setup-of-a-private-ethereum/   
 * https://blockgeeks.com/two-node-setup-of-a-private-ethereum-on-aws-with-contract-deployment-part-2/     
 * https://github.com/ethereum/go-ethereum/wiki/Command-Line-Options     
+     
+* https://medium.com/@mvmurthy/ethereum-for-web-developers-890be23d1d0c    
+
 ## a. Geth using command
 **eth  miner  personal  admin  txpool**    
 * geth version: show you the info about geth    
