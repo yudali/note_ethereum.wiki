@@ -71,7 +71,9 @@ get the peer information(better has public ip)
     
 then add this public node to your private node, when connected, both has connection to each other   
 (let the main chain longer than other chain)    
-`admin.addPeer("enode://f136e4cd5e7b087b458ffc035c815fc316fba54e476f22d629b07d5515a4c1519935a1f483aa2b7160949a63bc7d10f6805d60537b7fe1a79165fc7c01002caa@18.194.190.237:30303?discport=0")`    
+```
+admin.addPeer("enode://f136e4cd5e7b087b458ffc035c815fc316fba54e476f22d629b07d5515a4c1519935a1f483aa2b7160949a63bc7d10f6805d60537b7fe1a79165fc7c01002caa@18.194.190.237:30303?discport=0")
+```
 Note: the ip is public ip, otherwise it lose function after your ip changes    
     
 ## d.Send Ethers Between Accounts
