@@ -89,4 +89,6 @@ Node 2
 
 # 4. Solidity 
 * https://blockgeeks.com/guides/how-to-learn-solidity/    
+* http://solidity.readthedocs.io/en/develop/    
+
 
