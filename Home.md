@@ -85,4 +85,8 @@ Node 1
 `personal.unlockAccount(eth.coinbase)`    
 `eth.sendTransaction({from: eth.coinbase, to: "0xfb0104d3b425495c5575829be0ba9af825540f54", value: web3.toWei(10, "ether")})`    
 Node 2    
-`web3.fromWei(eth.getBalance(eth.coinbase), "ether")`
+`web3.fromWei(eth.getBalance(eth.coinbase), "ether")`    
+
+# 4. Solidity 
+* https://blockgeeks.com/guides/how-to-learn-solidity/    
+
