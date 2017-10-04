@@ -88,7 +88,8 @@ Node 2
 `web3.fromWei(eth.getBalance(eth.coinbase), "ether")`    
 
 # 4. Deploying Contract
-Open a NEW PowerShell prompt as Administrator (to ensure that it reloads the path)        
+Open a NEW PowerShell prompt as Administrator (to ensure that it reloads the path)   
+download https://nodejs.org/en/ install nodejs and npm for windows         
 `npm install -g npm`    
 `npm install -g --production windows-build-tools&nbsp; `      
 `npm install -g ethereumjs-testrpc truffle`              
