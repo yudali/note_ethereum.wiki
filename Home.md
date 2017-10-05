@@ -99,7 +99,10 @@ download https://nodejs.org/en/ install nodejs and npm for windows, Restart PC
 `npm install -g ethereumjs-testrpc truffle`              
 ## Truffle
 http://truffleframework.com/docs/getting_started/installation    
-type " code . " using vs coding    
+type " code . " using vs coding
+```    
+geth --networkid 19891110 --rpcapi eth,web3,net,personal  --rpccorsdomain  '*'  --rpc console
+```
 
 # 5. Solidity Learning
 * https://blockgeeks.com/guides/how-to-learn-solidity/    
