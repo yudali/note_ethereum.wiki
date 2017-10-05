@@ -67,7 +67,7 @@ then, create the chain by geth
     
 then, you can interact with console    
 ```
-geth --identity "MyTestNetNode" --datadir /path/to/test-net-blockchain --nodiscover --networkid 1999 console    
+geth --identity "MyTestNetNode" --datadir /path/to/test-net-blockchain --nodiscover --networkid 1999 --rpcapi eth,web3,personal --rpc  console    
 ```  
     
 ## c. P2P connection
