@@ -22,6 +22,7 @@
 
 ## a. Geth using command
 **eth  miner  personal  admin  txpool**    
+* ChainPath:  C:\Users\yudali\AppData\Roaming\Ethereum    
 * geth version: show you the info about geth    
 * geth --help :     
 * geth account new --datadir /path/to/...   
