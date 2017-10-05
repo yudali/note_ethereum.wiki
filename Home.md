@@ -2,6 +2,8 @@
   https://eu-central-1.console.aws.amazon.com/ec2/v2/home?region=eu-central-1#Instances:sort=instanceId    
   allow "ubuntu" has permission to write file in ftp folder for transfer file    
   `chown -R ubuntu /ftp`   
+  `pgrep geth`    
+  `kill pid`     
 
 # 2.Install geth client    
 `sudo apt-get install software-properties-common`      
