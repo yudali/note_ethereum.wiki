@@ -95,7 +95,7 @@ Node 2
 Open a NEW PowerShell prompt as Administrator (to ensure that it reloads the path)   
 download https://nodejs.org/en/ install nodejs and npm for windows, Restart PC             
 `npm install -g npm`    
-`npm install -g --production windows-build-tools&nbsp; `      
+`npm install -g --production windows-build-tools`       
 `npm install -g ethereumjs-testrpc truffle`              
 ## Truffle
 http://truffleframework.com/docs/getting_started/installation    
